@@ -35,10 +35,12 @@ Some servers refuse to be embedded in an iframe; the session dialog's **Open in 
 | File | Purpose |
 | --- | --- |
 | `index.html` | Sign-in gate, portal, settings, add-computer and session dialogs |
-| `app.js` | Machine detection, device list persistence, connect flow |
+| `detect.js` | Machine detection (OS, browser, GPU, screen, battery, network) |
+| `app.js` | Local sign-in state, device list, rendering |
+| `portal.js` | Device actions, dialogs, connect flow |
 | `style.css` | Dark UI, responsive grid, modal styling |
 
-No build step, no dependencies — drop the three files anywhere static.
+No build step, no dependencies — drop the files anywhere static.
 
 ## Hosting it
 
